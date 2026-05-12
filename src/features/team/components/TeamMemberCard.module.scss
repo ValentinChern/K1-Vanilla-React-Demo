@@ -1,0 +1,47 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.card {
+  @include m.card;
+  padding: v.$spacing-lg;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-sm;
+  align-items: flex-start;
+}
+
+.head {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-sm;
+  width: 100%;
+}
+
+.meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.name {
+  font-weight: v.$font-weight-bold;
+  @include m.truncate;
+}
+
+.role {
+  font-size: v.$font-size-xs;
+  color: var(--color-text-muted);
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: v.$spacing-sm;
+}
+
+.qrTrigger {
+  color: v.$color-primary;
+  font-size: v.$font-size-sm;
+  text-decoration: underline;
+}

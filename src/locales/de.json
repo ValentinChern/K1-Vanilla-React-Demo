@@ -1,0 +1,187 @@
+{
+  "app": {
+    "name": "K1 Task Hub"
+  },
+  "nav": {
+    "dashboard": "Übersicht",
+    "tasks": "Aufgaben",
+    "team": "Team",
+    "settings": "Einstellungen"
+  },
+  "header": {
+    "search": "Suchen…",
+    "toggleMenu": "Menü umschalten",
+    "theme": "Theme umschalten",
+    "notifications": "Benachrichtigungen"
+  },
+  "common": {
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "save": "Speichern",
+    "create": "Anlegen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "duplicate": "Duplizieren",
+    "copy": "Kopieren",
+    "clear": "Zurücksetzen",
+    "back": "Zurück",
+    "backToList": "Zur Liste",
+    "select": "Zeile auswählen",
+    "selectAll": "Alle auswählen",
+    "clearFilters": "Filter löschen",
+    "typeToConfirm": "{{value}} eingeben zum Bestätigen"
+  },
+  "login": {
+    "heroTitle": "Ein Hub für jede Team-Aufgabe",
+    "heroBody": "Verfolge Arbeit, liefere schneller und halte deine Stakeholder auf dem Laufenden.",
+    "title": "Anmelden",
+    "lead": "Willkommen zurück. Nutze dein Microsoft-Konto oder Demo-Zugangsdaten.",
+    "msSignIn": "Mit Microsoft anmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "submit": "Anmelden",
+    "demoCredentials": "Demo-Zugangsdaten"
+  },
+  "dashboard": {
+    "title": "Übersicht",
+    "totalTasks": "Aufgaben gesamt",
+    "completedPct": "Erledigt",
+    "overdue": "Überfällig",
+    "teamMembers": "Team-Mitglieder",
+    "activityChart": "Aufgaben-Aktivität · letzte 30 Tage",
+    "recentActivity": "Neueste Aktivität",
+    "created": "Erstellt",
+    "completed": "Erledigt",
+    "quickAdd": "Schnelle Aufgabe"
+  },
+  "tasks": {
+    "title": "Aufgaben",
+    "subtitle": "Alle laufenden Arbeiten — gefiltert und sortiert nach deinen Wünschen.",
+    "addTask": "Aufgabe anlegen",
+    "editTask": "Aufgabe bearbeiten",
+    "searchPlaceholder": "Aufgaben suchen…",
+    "filterStatus": "Status filtern",
+    "filterPriority": "Priorität filtern",
+    "emptyTitle": "Keine Treffer",
+    "emptyMessage": "Lösche Filter oder lege eine neue Aufgabe an.",
+    "deleteTitle": "Aufgabe löschen?",
+    "deleteMessage": "„{{title}}“ wird dauerhaft entfernt.",
+    "dueOn": "Fällig {{date}}",
+    "rowMenu": "Zeilenaktionen",
+    "bulkActions": "Sammelaktionen",
+    "bulkSelected": "{{count}} ausgewählt",
+    "changeStatus": "Status ändern",
+    "notFound": "Aufgabe nicht gefunden",
+    "notFoundMessage": "Diese Aufgabe wurde möglicherweise gelöscht.",
+    "columns": {
+      "title": "Titel",
+      "status": "Status",
+      "statusBadge": "Stufe",
+      "priority": "Priorität",
+      "assignee": "Zugewiesen",
+      "dueDate": "Fällig",
+      "size": "Größe"
+    },
+    "status": {
+      "todo": "Offen",
+      "in_progress": "In Arbeit",
+      "done": "Erledigt",
+      "cancelled": "Abgebrochen"
+    },
+    "priority": {
+      "low": "Niedrig",
+      "medium": "Mittel",
+      "high": "Hoch",
+      "critical": "Kritisch"
+    },
+    "detail": {
+      "updated": "Zuletzt aktualisiert"
+    },
+    "form": {
+      "title": "Titel",
+      "description": "Beschreibung",
+      "status": "Status",
+      "priority": "Priorität",
+      "assignee": "Zugewiesen",
+      "dueDate": "Fälligkeitsdatum",
+      "tags": "Tags",
+      "phone": "Telefon",
+      "idCopied": "ID kopiert"
+    }
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "Alle Personen im Projekt auf einen Blick.",
+    "invite": "Mitglied einladen",
+    "sendInvite": "Einladung senden",
+    "searchPlaceholder": "Name, E-Mail, Rolle…",
+    "filterByRole": "Nach Rolle filtern",
+    "emptyTitle": "Keine Treffer",
+    "emptyMessage": "Filter anpassen oder jemanden neu einladen.",
+    "email": "E-Mail",
+    "role": "Rolle",
+    "inviteMessage": "Persönliche Notiz (optional)",
+    "showQR": "QR anzeigen",
+    "activeTasks": "{{count}} aktive Aufgaben",
+    "roles": {
+      "admin": "Admin",
+      "manager": "Manager",
+      "member": "Mitglied",
+      "viewer": "Betrachter"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "tabs": {
+      "general": "Allgemein",
+      "notifications": "Benachrichtigungen",
+      "security": "Sicherheit",
+      "danger": "Gefahrenzone"
+    },
+    "general": {
+      "displayName": "Anzeigename",
+      "email": "E-Mail",
+      "language": "Sprache",
+      "languages": {
+        "en": "Englisch",
+        "de": "Deutsch"
+      }
+    },
+    "notifications": {
+      "emailDigest": "Tägliche E-Mail-Zusammenfassung",
+      "emailDigestHint": "Versendet eine Übersicht jeden Morgen.",
+      "push": "Push-Benachrichtigungen",
+      "pushHint": "Browser-Benachrichtigungen bei neuen Erwähnungen.",
+      "mentions": "Mich erwähnen",
+      "mentionsHint": "Benachrichtigt bei Erwähnungen.",
+      "taskUpdates": "Aufgaben-Updates",
+      "taskUpdatesHint": "Benachrichtigt bei Änderungen an beobachteten Aufgaben."
+    },
+    "security": {
+      "cardNumber": "Zahlungskarte",
+      "ipAllowlist": "IP-Allowlist (eine pro Zeile, CIDR möglich)",
+      "twoFactor": "Zwei-Faktor-Authentifizierung",
+      "enabled": "Aktiv",
+      "disabled": "Inaktiv"
+    },
+    "danger": {
+      "title": "Gefahrenzone",
+      "body": "Das Löschen entfernt alle Aufgaben, Mitglieder und Historie endgültig.",
+      "delete": "Workspace löschen",
+      "confirmTitle": "Workspace löschen?",
+      "confirmBody": "DELETE eingeben, um zu bestätigen. Alle Daten gehen verloren.",
+      "deletedToast": "Löschung wurde geplant"
+    }
+  },
+  "notifications": {
+    "title": "Benachrichtigungen",
+    "markAllRead": "Alle als gelesen markieren",
+    "emptyTitle": "Nichts Neues",
+    "emptyMessage": "Neue Benachrichtigungen erscheinen hier."
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "message": "Die gesuchte Seite wurde verschoben oder existiert nicht mehr.",
+    "cta": "Zur Übersicht"
+  }
+}

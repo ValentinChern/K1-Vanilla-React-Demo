@@ -1,0 +1,91 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.wrapper {
+  width: 100%;
+  overflow-x: auto;
+  @include m.card;
+  @include m.scrollbar-thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 720px;
+}
+
+.head {
+  background: var(--color-surface-sunken);
+}
+
+.headerCell {
+  padding: v.$spacing-sm v.$spacing-md;
+  text-align: left;
+  font-size: v.$font-size-xs;
+  font-weight: v.$font-weight-bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+  cursor: default;
+  white-space: nowrap;
+
+  &--sortable { cursor: pointer; user-select: none; }
+}
+
+.headerInner {
+  display: inline-flex;
+  align-items: center;
+  gap: v.$spacing-xs;
+}
+
+.row {
+  @include m.transition(background-color);
+
+  &:hover { background: var(--color-surface-sunken); }
+
+  &--selected { background: rgba(91, 95, 199, 0.08); }
+}
+
+.cell {
+  padding: v.$spacing-sm v.$spacing-md;
+  border-bottom: 1px solid var(--color-border);
+  font-size: v.$font-size-md;
+  vertical-align: middle;
+}
+
+.footer {
+  @include m.flex-between;
+  padding: v.$spacing-sm v.$spacing-md;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface-sunken);
+  flex-wrap: wrap;
+  gap: v.$spacing-sm;
+}
+
+.pagination {
+  display: inline-flex;
+  align-items: center;
+  gap: v.$spacing-xs;
+}
+
+.pageBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: v.$radius-md;
+  border: 1px solid var(--color-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface-raised);
+
+  &:disabled { opacity: 0.5; cursor: not-allowed; }
+  &:not(:disabled):hover { background: var(--color-surface-sunken); }
+}
+
+.empty {
+  padding: v.$spacing-2xl;
+  text-align: center;
+  color: var(--color-text-muted);
+}

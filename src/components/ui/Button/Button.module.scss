@@ -1,0 +1,74 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.button {
+  @include m.flex-center;
+  gap: v.$spacing-sm;
+  padding: 0 v.$spacing-md;
+  height: 36px;
+  border-radius: v.$radius-md;
+  font-size: v.$font-size-md;
+  font-weight: v.$font-weight-medium;
+  border: 1px solid transparent;
+  @include m.transition(background, border-color, color, box-shadow, transform);
+  user-select: none;
+  white-space: nowrap;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:not(:disabled):active {
+    transform: translateY(1px);
+  }
+
+  &--primary {
+    background: v.$color-primary;
+    color: v.$color-text-inverse;
+
+    &:not(:disabled):hover { background: v.$color-primary-dark; }
+  }
+
+  &--secondary {
+    background: var(--color-surface-raised);
+    color: var(--color-text);
+    border-color: var(--color-border-strong);
+
+    &:not(:disabled):hover { background: var(--color-surface-sunken); }
+  }
+
+  &--ghost {
+    background: transparent;
+    color: var(--color-text);
+
+    &:not(:disabled):hover { background: var(--color-surface-sunken); }
+  }
+
+  &--danger {
+    background: v.$color-danger;
+    color: v.$color-text-inverse;
+
+    &:not(:disabled):hover { filter: brightness(0.92); }
+  }
+
+  &--sm { height: 28px; padding: 0 v.$spacing-sm; font-size: v.$font-size-sm; }
+  &--lg { height: 44px; padding: 0 v.$spacing-lg; font-size: v.$font-size-lg; }
+
+  &--block { width: 100%; }
+
+  &__icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__spinner {
+    width: 14px;
+    height: 14px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 700ms linear infinite;
+  }
+}

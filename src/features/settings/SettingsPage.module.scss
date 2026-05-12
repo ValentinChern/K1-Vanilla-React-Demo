@@ -1,0 +1,107 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-lg;
+}
+
+.title {
+  font-size: v.$font-size-2xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.tabsList {
+  display: flex;
+  gap: v.$spacing-sm;
+  border-bottom: 1px solid var(--color-border);
+  overflow-x: auto;
+  @include m.scrollbar-thin;
+}
+
+.tabsTrigger {
+  padding: v.$spacing-sm v.$spacing-md;
+  border-bottom: 2px solid transparent;
+  color: var(--color-text-muted);
+  font-weight: v.$font-weight-medium;
+  white-space: nowrap;
+  @include m.transition(color, border-color);
+
+  &:hover { color: var(--color-text); }
+
+  &[data-state='active'] {
+    color: v.$color-primary;
+    border-bottom-color: v.$color-primary;
+  }
+}
+
+.tabContent {
+  padding-top: v.$spacing-lg;
+}
+
+.card {
+  @include m.card;
+  padding: v.$spacing-lg;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-md;
+  max-width: 640px;
+}
+
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: v.$spacing-sm 0;
+  border-bottom: 1px solid var(--color-border);
+
+  &:last-of-type { border-bottom: none; }
+}
+
+.toggleRow__label {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggleRow__title {
+  font-weight: v.$font-weight-medium;
+}
+
+.toggleRow__hint {
+  font-size: v.$font-size-xs;
+  color: var(--color-text-muted);
+}
+
+.switch {
+  width: 40px;
+  height: 22px;
+  background: var(--color-border-strong);
+  border-radius: 9999px;
+  position: relative;
+  @include m.transition(background);
+
+  &[data-state='checked'] {
+    background: v.$color-primary;
+  }
+}
+
+.switchThumb {
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: white;
+  border-radius: 50%;
+  transform: translateX(2px);
+  @include m.transition(transform);
+  box-shadow: v.$shadow-sm;
+
+  &[data-state='checked'] { transform: translateX(20px); }
+}
+
+.dangerCard {
+  @extend .card;
+  border-color: v.$color-danger;
+  background: v.$color-danger-bg;
+  color: darken(v.$color-danger, 8%);
+}

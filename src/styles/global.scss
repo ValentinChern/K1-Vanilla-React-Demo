@@ -1,0 +1,64 @@
+@use 'reset';
+@use 'variables' as v;
+@use 'typography';
+@use 'animations';
+@use 'mixins' as m;
+
+:root {
+  --color-primary:        #{v.$color-primary};
+  --color-primary-dark:   #{v.$color-primary-dark};
+  --color-primary-light:  #{v.$color-primary-light};
+
+  --color-surface:        #{v.$color-surface};
+  --color-surface-raised: #{v.$color-surface-raised};
+  --color-surface-sunken: #{v.$color-surface-sunken};
+  --color-border:         #{v.$color-border};
+  --color-border-strong:  #{v.$color-border-strong};
+
+  --color-text:           #{v.$color-text};
+  --color-text-muted:     #{v.$color-text-muted};
+  --color-text-disabled:  #{v.$color-text-disabled};
+
+  --color-success:        #{v.$color-success};
+  --color-warning:        #{v.$color-warning};
+  --color-danger:         #{v.$color-danger};
+  --color-info:           #{v.$color-info};
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --color-surface:        #11131c;
+  --color-surface-raised: #1a1d2b;
+  --color-surface-sunken: #0b0d14;
+  --color-border:         #2a2e40;
+  --color-border-strong:  #3a3f55;
+
+  --color-text:           #f3f4f8;
+  --color-text-muted:     #a3a8b9;
+  --color-text-disabled:  #5b6178;
+
+  color-scheme: dark;
+}
+
+html, body {
+  font-family: v.$font-sans;
+  font-size: v.$font-size-md;
+  color: var(--color-text);
+  background: var(--color-surface);
+}
+
+#root {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+::selection {
+  background: v.$color-primary;
+  color: v.$color-text-inverse;
+}
+
+:focus-visible {
+  @include m.focus-ring;
+}

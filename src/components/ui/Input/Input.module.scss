@@ -1,0 +1,73 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-xs;
+  width: 100%;
+
+  &__label {
+    font-size: v.$font-size-sm;
+    font-weight: v.$font-weight-medium;
+    color: var(--color-text);
+  }
+
+  &__required {
+    color: v.$color-danger;
+    margin-left: 2px;
+  }
+
+  &__hint {
+    font-size: v.$font-size-xs;
+    color: var(--color-text-muted);
+  }
+
+  &__error {
+    font-size: v.$font-size-xs;
+    color: v.$color-danger;
+  }
+}
+
+.input {
+  width: 100%;
+  height: 36px;
+  padding: 0 v.$spacing-md;
+  border-radius: v.$radius-md;
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-surface-raised);
+  color: var(--color-text);
+  @include m.transition(border-color, box-shadow);
+
+  &::placeholder { color: var(--color-text-disabled); }
+
+  &:hover:not(:disabled) { border-color: v.$color-primary-light; }
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-primary;
+    box-shadow: 0 0 0 3px rgba(91, 95, 199, 0.18);
+  }
+
+  &:disabled {
+    background: var(--color-surface-sunken);
+    cursor: not-allowed;
+  }
+
+  &--error {
+    border-color: v.$color-danger;
+
+    &:focus {
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.18);
+    }
+  }
+}
+
+.textarea {
+  @extend .input;
+  height: auto;
+  min-height: 96px;
+  padding: v.$spacing-sm v.$spacing-md;
+  resize: vertical;
+  font-family: inherit;
+}

@@ -1,0 +1,23 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-lg;
+}
+
+.header {
+  @include m.flex-between;
+  flex-wrap: wrap;
+  gap: v.$spacing-md;
+}
+
+.header__title {
+  font-size: v.$font-size-2xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.header__subtitle {
+  color: var(--color-text-muted);
+}

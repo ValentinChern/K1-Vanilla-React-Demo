@@ -1,0 +1,63 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 18, 32, 0.45);
+  z-index: v.$z-modal;
+  animation: fadeIn 200ms ease both;
+}
+
+.content {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(480px, 96vw);
+  background: var(--color-surface-raised);
+  z-index: v.$z-modal + 1;
+  display: flex;
+  flex-direction: column;
+  box-shadow: v.$shadow-lg;
+  animation: slideInRight 240ms ease both;
+  outline: none;
+}
+
+.content--wide { width: min(640px, 96vw); }
+
+.header {
+  @include m.flex-between;
+  padding: v.$spacing-md v.$spacing-lg;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.title {
+  font-size: v.$font-size-lg;
+  font-weight: v.$font-weight-bold;
+}
+
+.close {
+  width: 32px;
+  height: 32px;
+  border-radius: v.$radius-md;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover { background: var(--color-surface-sunken); }
+}
+
+.body {
+  flex: 1;
+  overflow: auto;
+  padding: v.$spacing-lg;
+}
+
+.footer {
+  padding: v.$spacing-md v.$spacing-lg;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  gap: v.$spacing-sm;
+  justify-content: flex-end;
+}

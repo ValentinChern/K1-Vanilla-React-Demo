@@ -1,0 +1,45 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 18, 32, 0.45);
+  z-index: v.$z-modal;
+  animation: fadeIn 200ms ease both;
+}
+
+.content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(440px, 92vw);
+  background: var(--color-surface-raised);
+  border-radius: v.$radius-lg;
+  box-shadow: v.$shadow-lg;
+  padding: v.$spacing-lg;
+  z-index: v.$z-modal + 1;
+  animation: scaleIn 180ms ease both;
+}
+
+.title {
+  font-size: v.$font-size-lg;
+  font-weight: v.$font-weight-bold;
+  margin-bottom: v.$spacing-sm;
+}
+
+.description {
+  color: var(--color-text-muted);
+  margin-bottom: v.$spacing-md;
+}
+
+.confirmField {
+  margin-bottom: v.$spacing-md;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: v.$spacing-sm;
+}

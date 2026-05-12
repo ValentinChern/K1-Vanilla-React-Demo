@@ -1,0 +1,37 @@
+@use '../../../styles/variables' as v;
+@use '../../../styles/mixins' as m;
+
+.taskCard {
+  @include m.card;
+  padding: v.$spacing-md;
+  @include m.transition(box-shadow, border-color);
+
+  &:hover { box-shadow: v.$shadow-md; }
+
+  &--overdue { border-left: 3px solid v.$color-danger; }
+  &--completed { opacity: 0.7; }
+
+  &__title {
+    font-size: v.$font-size-md;
+    font-weight: v.$font-weight-medium;
+    @include m.truncate;
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: v.$spacing-sm;
+    margin-top: v.$spacing-sm;
+    flex-wrap: wrap;
+  }
+
+  &__date {
+    font-size: v.$font-size-xs;
+    color: var(--color-text-muted);
+  }
+
+  @include m.respond-to('md') {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+}

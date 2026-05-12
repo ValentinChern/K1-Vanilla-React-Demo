@@ -1,0 +1,108 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-lg;
+}
+
+.title {
+  font-size: v.$font-size-2xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$spacing-md;
+
+  @include m.respond-to('sm') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include m.respond-to('lg') {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat {
+  @include m.card;
+  padding: v.$spacing-lg;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-sm;
+}
+
+.stat__label {
+  font-size: v.$font-size-sm;
+  color: var(--color-text-muted);
+}
+
+.stat__value {
+  font-size: v.$font-size-3xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.stat__delta {
+  font-size: v.$font-size-xs;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$spacing-md;
+
+  @include m.respond-to('lg') {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.card {
+  @include m.card;
+  padding: v.$spacing-lg;
+}
+
+.cardTitle {
+  font-size: v.$font-size-lg;
+  font-weight: v.$font-weight-bold;
+  margin-bottom: v.$spacing-md;
+}
+
+.activity {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-md;
+}
+
+.activity__item {
+  display: flex;
+  gap: v.$spacing-sm;
+  align-items: flex-start;
+}
+
+.activity__text {
+  flex: 1;
+}
+
+.activity__time {
+  font-size: v.$font-size-xs;
+  color: var(--color-text-muted);
+}
+
+.fab {
+  position: fixed;
+  bottom: v.$spacing-xl;
+  right: v.$spacing-xl;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: v.$color-primary;
+  color: v.$color-text-inverse;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: v.$shadow-lg;
+  z-index: v.$z-sticky;
+
+  &:hover { background: v.$color-primary-dark; }
+}

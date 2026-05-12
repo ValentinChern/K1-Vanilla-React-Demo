@@ -1,0 +1,93 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  background: var(--color-surface);
+
+  @include m.respond-to('md') {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.aside {
+  display: none;
+  background: linear-gradient(135deg, v.$color-primary 0%, v.$color-primary-dark 100%);
+  color: v.$color-text-inverse;
+  padding: v.$spacing-2xl;
+  flex-direction: column;
+  justify-content: space-between;
+
+  @include m.respond-to('md') {
+    display: flex;
+  }
+}
+
+.aside__brand {
+  display: flex;
+  align-items: center;
+  gap: v.$spacing-sm;
+  font-weight: v.$font-weight-bold;
+  font-size: v.$font-size-lg;
+}
+
+.aside__brandMark {
+  width: 40px;
+  height: 40px;
+  border-radius: v.$radius-md;
+  background: rgba(255, 255, 255, 0.18);
+  @include m.flex-center;
+}
+
+.aside__pitch {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-md;
+  max-width: 380px;
+}
+
+.aside__pitch h1 {
+  font-size: v.$font-size-3xl;
+  line-height: 1.15;
+}
+
+.aside__footer {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: v.$font-size-sm;
+}
+
+.form {
+  @include m.flex-center;
+  flex-direction: column;
+  padding: v.$spacing-2xl;
+}
+
+.form__inner {
+  width: min(380px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-md;
+}
+
+.form__title {
+  font-size: v.$font-size-2xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.form__lead {
+  color: var(--color-text-muted);
+  margin-bottom: v.$spacing-md;
+}
+
+.demo {
+  margin-top: v.$spacing-md;
+  padding: v.$spacing-md;
+  border-radius: v.$radius-md;
+  background: var(--color-surface-sunken);
+  font-size: v.$font-size-sm;
+  color: var(--color-text-muted);
+}
+
+.demo strong { color: var(--color-text); }

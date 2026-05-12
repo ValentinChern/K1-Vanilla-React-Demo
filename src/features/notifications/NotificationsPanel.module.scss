@@ -1,0 +1,59 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-md;
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-sm;
+}
+
+.groupLabel {
+  font-size: v.$font-size-xs;
+  font-weight: v.$font-weight-bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.item {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: v.$spacing-sm;
+  padding: v.$spacing-sm;
+  border-radius: v.$radius-md;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-raised);
+  align-items: center;
+  cursor: pointer;
+  @include m.transition(background);
+
+  &:hover { background: var(--color-surface-sunken); }
+  &--unread { border-left: 3px solid v.$color-primary; }
+}
+
+.title {
+  font-weight: v.$font-weight-medium;
+}
+
+.message {
+  font-size: v.$font-size-sm;
+  color: var(--color-text-muted);
+}
+
+.time {
+  font-size: v.$font-size-xs;
+  color: var(--color-text-muted);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: v.$spacing-md;
+}

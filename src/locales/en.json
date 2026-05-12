@@ -1,0 +1,187 @@
+{
+  "app": {
+    "name": "K1 Task Hub"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "tasks": "Tasks",
+    "team": "Team",
+    "settings": "Settings"
+  },
+  "header": {
+    "search": "Search…",
+    "toggleMenu": "Toggle menu",
+    "theme": "Toggle theme",
+    "notifications": "Notifications"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "create": "Create",
+    "delete": "Delete",
+    "edit": "Edit",
+    "duplicate": "Duplicate",
+    "copy": "Copy",
+    "clear": "Clear",
+    "back": "Back",
+    "backToList": "Back to list",
+    "select": "Select row",
+    "selectAll": "Select all",
+    "clearFilters": "Clear filters",
+    "typeToConfirm": "Type {{value}} to confirm"
+  },
+  "login": {
+    "heroTitle": "One hub for every team task",
+    "heroBody": "Track work, ship faster, and keep your stakeholders in the loop — all in one place.",
+    "title": "Sign in",
+    "lead": "Welcome back. Use your Microsoft account or demo credentials.",
+    "msSignIn": "Sign in with Microsoft",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "demoCredentials": "Demo credentials"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalTasks": "Total tasks",
+    "completedPct": "Completion",
+    "overdue": "Overdue",
+    "teamMembers": "Team members",
+    "activityChart": "Task activity · last 30 days",
+    "recentActivity": "Recent activity",
+    "created": "Created",
+    "completed": "Completed",
+    "quickAdd": "Quick add task"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "subtitle": "All work in flight, filtered and sorted to your liking.",
+    "addTask": "Add task",
+    "editTask": "Edit task",
+    "searchPlaceholder": "Search tasks…",
+    "filterStatus": "Filter status",
+    "filterPriority": "Filter priority",
+    "emptyTitle": "No tasks match these filters",
+    "emptyMessage": "Try clearing the filters or adding a new task.",
+    "deleteTitle": "Delete task?",
+    "deleteMessage": "“{{title}}” will be removed permanently.",
+    "dueOn": "Due {{date}}",
+    "rowMenu": "Row actions",
+    "bulkActions": "Bulk actions",
+    "bulkSelected": "{{count}} selected",
+    "changeStatus": "Change status",
+    "notFound": "Task not found",
+    "notFoundMessage": "This task may have been deleted or you don't have access.",
+    "columns": {
+      "title": "Title",
+      "status": "Status",
+      "statusBadge": "Stage",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "dueDate": "Due",
+      "size": "Size"
+    },
+    "status": {
+      "todo": "To do",
+      "in_progress": "In progress",
+      "done": "Done",
+      "cancelled": "Cancelled"
+    },
+    "priority": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "critical": "Critical"
+    },
+    "detail": {
+      "updated": "Last updated"
+    },
+    "form": {
+      "title": "Title",
+      "description": "Description",
+      "status": "Status",
+      "priority": "Priority",
+      "assignee": "Assignee",
+      "dueDate": "Due date",
+      "tags": "Tags",
+      "phone": "Contact phone",
+      "idCopied": "Task ID copied"
+    }
+  },
+  "team": {
+    "title": "Team",
+    "subtitle": "Everyone on the project — at a glance.",
+    "invite": "Invite member",
+    "sendInvite": "Send invite",
+    "searchPlaceholder": "Search by name, email, role…",
+    "filterByRole": "Filter by role",
+    "emptyTitle": "No matches",
+    "emptyMessage": "Adjust the filters or invite someone new.",
+    "email": "Email",
+    "role": "Role",
+    "inviteMessage": "Personal note (optional)",
+    "showQR": "Show QR",
+    "activeTasks": "{{count}} active tasks",
+    "roles": {
+      "admin": "Admin",
+      "manager": "Manager",
+      "member": "Member",
+      "viewer": "Viewer"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "tabs": {
+      "general": "General",
+      "notifications": "Notifications",
+      "security": "Security",
+      "danger": "Danger zone"
+    },
+    "general": {
+      "displayName": "Display name",
+      "email": "Email",
+      "language": "Language",
+      "languages": {
+        "en": "English",
+        "de": "Deutsch"
+      }
+    },
+    "notifications": {
+      "emailDigest": "Daily email digest",
+      "emailDigestHint": "Send a roll-up of activity each morning.",
+      "push": "Push notifications",
+      "pushHint": "Browser alerts for new mentions.",
+      "mentions": "Mention me",
+      "mentionsHint": "Notify when someone mentions you in a comment.",
+      "taskUpdates": "Task updates",
+      "taskUpdatesHint": "Notify on changes to tasks you watch."
+    },
+    "security": {
+      "cardNumber": "Payment card",
+      "ipAllowlist": "IP allowlist (one per line, CIDR supported)",
+      "twoFactor": "Two-factor authentication",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "danger": {
+      "title": "Danger zone",
+      "body": "Deleting your workspace removes all tasks, members, and history. This cannot be undone.",
+      "delete": "Delete workspace",
+      "confirmTitle": "Delete workspace?",
+      "confirmBody": "Type DELETE to confirm. All data will be permanently removed.",
+      "deletedToast": "Workspace queued for deletion"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAllRead": "Mark all read",
+    "emptyTitle": "All caught up",
+    "emptyMessage": "You'll see new notifications here as they happen."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The page you were looking for has moved or no longer exists.",
+    "cta": "Go to dashboard"
+  }
+}

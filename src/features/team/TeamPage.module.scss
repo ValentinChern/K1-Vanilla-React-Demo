@@ -1,0 +1,45 @@
+@use '../../styles/variables' as v;
+@use '../../styles/mixins' as m;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-lg;
+}
+
+.header {
+  @include m.flex-between;
+  flex-wrap: wrap;
+  gap: v.$spacing-md;
+}
+
+.title {
+  font-size: v.$font-size-2xl;
+  font-weight: v.$font-weight-bold;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$spacing-sm;
+
+  @include m.respond-to('md') {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$spacing-md;
+
+  @include m.respond-to('sm') {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include m.respond-to('lg') {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  @include m.respond-to('xl') {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

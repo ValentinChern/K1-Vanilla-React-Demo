@@ -1,0 +1,48 @@
+@use '../../../styles/variables' as v;
+
+.wrapper {
+  width: 100%;
+
+  :global(.rs__control) {
+    min-height: 36px;
+    border-radius: v.$radius-md;
+    border-color: var(--color-border-strong);
+    background: var(--color-surface-raised);
+    box-shadow: none;
+  }
+
+  :global(.rs__control--is-focused) {
+    border-color: v.$color-primary;
+    box-shadow: 0 0 0 3px rgba(91, 95, 199, 0.18);
+  }
+
+  :global(.rs__menu) {
+    border-radius: v.$radius-md;
+    border: 1px solid var(--color-border);
+    box-shadow: v.$shadow-md;
+    overflow: hidden;
+    background: var(--color-surface-raised);
+    z-index: v.$z-dropdown;
+  }
+
+  :global(.rs__option--is-focused) {
+    background: var(--color-surface-sunken);
+  }
+
+  :global(.rs__option--is-selected) {
+    background: v.$color-primary;
+    color: v.$color-text-inverse;
+  }
+
+  :global(.rs__multi-value) {
+    background: var(--color-surface-sunken);
+    border-radius: v.$radius-sm;
+  }
+
+  :global(.rs__placeholder) { color: var(--color-text-disabled); }
+
+  :global(.rs__single-value),
+  :global(.rs__input-container) {
+    color: var(--color-text);
+  }
+}
